@@ -312,7 +312,6 @@ ADA_061_19_00_26b6fbc0.jpg
 ADA_063_39_00_26b6fbc0.jpg
 ADA_064_59_00_26b6fbc0.jpg
 ADA_065_79_00_26b6fbc0.jpg
-ADA_066_29_00_26b6fbc0.jpg
 ADA_067_29_00_26b6fbc0.jpg
 ADA_069_99_00_26b6fbc0.jpg
 ADA_073_59_00_26b6fbc0.jpg
